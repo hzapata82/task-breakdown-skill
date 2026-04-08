@@ -1,0 +1,42 @@
+{
+  "eval_id": 0,
+  "eval_name": "blog-platform-breakdown",
+  "prompt": "I want to create a blog platform where users can create accounts, write posts, comment on posts, and like posts. Users should be able to follow other users and see a feed of posts from people they follow.",
+  "assertions": [
+    {
+      "text": "Output contains a section labeled '## User Stories'",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output contains user story entries with IDs like 'US-001', 'US-002', etc.",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output contains a section labeled '## Task Breakdown'",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output contains task entries with IDs like 'TASK-001', 'TASK-002', etc.",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Each task entry has an 'Associated Story:' field linking to a user story ID",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output does NOT contain actual code implementation (no code blocks with implementation details)",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output follows markdown format with proper heading structure",
+      "passed": false,
+      "evidence": ""
+    }
+  ]
+}

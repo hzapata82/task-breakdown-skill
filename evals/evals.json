@@ -1,0 +1,23 @@
+{
+  "skill_name": "task-breakdown-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to create a blog platform where users can create accounts, write posts, comment on posts, and like posts. Users should be able to follow other users and see a feed of posts from people they follow.",
+      "expected_output": "A detailed task breakdown organized by user stories covering user authentication, post creation, commenting, liking, following, and feed functionality for a blog platform.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Build an e-commerce website for selling handmade crafts. Users should be able to browse products by category, add items to cart, checkout with payment processing, view order history, and leave product reviews. Administrators should be able to manage products, categories, and orders.",
+      "expected_output": "A detailed task breakdown organized by user stories covering product browsing, cart management, checkout process, payment processing, order history, product reviews, and admin functionality for an e-commerce site.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Create a project management tool for software teams. Features should include creating projects, adding tasks to projects, assigning tasks to team members, setting due dates, tracking progress with status updates, adding comments to tasks, and generating progress reports.",
+      "expected_output": "A detailed task breakdown organized by user stories covering project creation, task management, team collaboration, progress tracking, and reporting functionality for a project management tool.",
+      "files": []
+    }
+  ]
+}

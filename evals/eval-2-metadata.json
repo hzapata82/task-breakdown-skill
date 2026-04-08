@@ -1,0 +1,42 @@
+{
+  "eval_id": 2,
+  "eval_name": "project-management-tool-breakdown",
+  "prompt": "Create a project management tool for software teams. Features should include creating projects, adding tasks to projects, assigning tasks to team members, setting due dates, tracking progress with status updates, adding comments to tasks, and generating progress reports.",
+  "assertions": [
+    {
+      "text": "Output contains a section labeled '## User Stories'",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output contains user story entries with IDs like 'US-001', 'US-002', etc.",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output contains a section labeled '## Task Breakdown'",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output contains task entries with IDs like 'TASK-001', 'TASK-002', etc.",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Each task entry has an 'Associated Story:' field linking to a user story ID",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output does NOT contain actual code implementation (no code blocks with implementation details)",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "Output follows markdown format with proper heading structure",
+      "passed": false,
+      "evidence": ""
+    }
+  ]
+}
